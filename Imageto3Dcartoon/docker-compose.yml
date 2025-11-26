@@ -7,7 +7,7 @@ services:
       args:
         UID: 1000
         GID: 1000
-    image: "stir/comfyui-v0.3.59"
+    image: "stiryourmind/comfyui-v0.3.59"
     container_name: comfyui-aibooth
     restart: unless-stopped
     

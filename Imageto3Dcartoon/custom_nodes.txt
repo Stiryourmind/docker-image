@@ -11,4 +11,4 @@ https://github.com/kaibioinfo/ComfyUI_AdvancedRefluxControl.git
 https://github.com/ltdrdata/ComfyUI-Impact-Pack.git
 https://github.com/kijai/ComfyUI-Florence2.git
 https://github.com/sipherxyz/comfyui-art-venture.git
-#https://github.com/lldacing/ComfyUI_PuLID_Flux_ll.git
+https://github.com/lldacing/ComfyUI_PuLID_Flux_ll.git
